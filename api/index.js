@@ -1,2 +1,2 @@
-const app = require('../src/index.js');
-module.exports = app;
+import app from '../src/index.js';
+export default app;
